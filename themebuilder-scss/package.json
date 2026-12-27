@@ -20,7 +20,7 @@
     "less": "^3.13.1",
     "postcss": "^8.2.6",
     "sass": "^1.38.0",
-    "semver": "^5.7.1"
+    "semver": "^6.0.0"
   },
   "scripts": {
     "test": "jest --coverage --verbose --runInBand",
